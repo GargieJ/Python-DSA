@@ -13,3 +13,15 @@ if (word2==rev):
   print(word2,"is a palindrome!")
 else:
   print(word2,"is not a palindrome!")
+
+#logic-based-2
+left = 0
+right= len(word2)-1
+while left<right:
+   if word2[left]!=word2[right]:
+      print(word2,"is not a palindrome!")
+      break
+   left+=1
+   right-=1
+else:
+   print(word2,"is a palindrome!")
