@@ -10,5 +10,8 @@ for i in range(len(word)):
 print(count)
 
 #built-in
-
 print(len(set(word)))
+
+#built-in-2
+from collections import Counter
+print(Counter(word))
