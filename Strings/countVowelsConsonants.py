@@ -1,0 +1,12 @@
+word = "precision@k"
+c = 0
+v = 0
+
+for i in word:
+    if ( i.lower() in "aeiou"):
+        v+=1
+    elif ( i.lower().isalnum()):
+        c+=1
+
+print("Vowels:", v)
+print("Consonants:", c)
