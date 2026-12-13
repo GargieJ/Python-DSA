@@ -12,6 +12,6 @@ print(count)
 #built-in
 print(len(set(word)))
 
-#built-in-2
+#built-in-2 (dictionary style output)
 from collections import Counter
 print(Counter(word))
