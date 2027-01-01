@@ -10,3 +10,5 @@ for i in a:
         unique.append(i)
 print(unique)
 
+
+

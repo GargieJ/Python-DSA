@@ -1,0 +1,7 @@
+{
+    "workbench.colorTheme": "Dark 2026",
+    "chat.agent.enabled": false,
+    "chat.disableAIFeatures": true,
+    "freeAI.suggestions.model": "",
+    "freeAI.suggestions.enabled": false
+}

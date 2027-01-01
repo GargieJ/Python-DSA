@@ -6,8 +6,6 @@ print(c)
 d = list(reversed(a))
 print(d)
 
-e = a.reverse()
-print(list(e))
 
 print("a now :",a)
 
